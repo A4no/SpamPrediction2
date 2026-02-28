@@ -5,7 +5,7 @@ The goal was to build an optimized and scalable model capable of accurately dist
 
 The project demonstrates a complete ML workflow including preprocessing, encoding, dimensionality reduction, model tuning, and evaluation.
 
-🚀 Technologies Used
+Technologies Used
 
 Python
 
@@ -17,8 +17,8 @@ Pandas
 
 NumPy
 
-🧠 Machine Learning Pipeline
-1️⃣ Data Preprocessing
+Machine Learning Pipeline
+Data Preprocessing
 
 Cleaned and prepared text/message data
 
@@ -30,7 +30,7 @@ OneHotEncoder
 
 OrdinalEncoder
 
-2️⃣ Dimensionality Reduction
+Dimensionality Reduction
 
 Applied PCA (Principal Component Analysis) to reduce feature dimensionality and improve computational efficiency.
 
@@ -50,7 +50,7 @@ Model Evaluation
 
 Evaluated model using classification metrics such as:
 
-Accuracy: 
+Accuracy: 0.9128666666666667
 
 Key Highlights
 
@@ -62,6 +62,6 @@ Hyperparameter optimization
 
 Structured and reusable pipeline design
 
-🎯 Objective
+Objective
 
 To develop a robust spam detection system using modern machine learning techniques while applying best practices in preprocessing, model selection, and optimization.
